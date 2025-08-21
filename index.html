@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inventory Management</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Inventory Management</h1>
+
+    <!-- Add Product -->
+    <div class="card">
+      <h2>Add Product</h2>
+      <input type="text" id="addName" placeholder="Product name">
+      <input type="number" id="addQty" placeholder="Quantity" min="1">
+      <button onclick="handleAdd()">Add Product</button>
+    </div>
+
+    <!-- Remove Product -->
+    <div class="card">
+      <h2>Remove Product</h2>
+      <input type="text" id="removeName" placeholder="Product name">
+      <input type="number" id="removeQty" placeholder="Quantity" min="1">
+      <button onclick="handleRemove()">Remove Product</button>
+    </div>
+
+    <!-- Inventory Display -->
+    <div class="card">
+      <h2>Current Inventory</h2>
+      <ul id="inventoryList"></ul>
+    </div>
+
+    <!-- Log Display -->
+    <div class="card log">
+      <h2>Logs</h2>
+      <div id="logOutput"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

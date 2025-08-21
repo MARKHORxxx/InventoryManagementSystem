@@ -1,0 +1,71 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f7f9fc;
+  color: #333;
+  margin: 0;
+  padding: 20px;
+}
+
+.container {
+  max-width: 700px;
+  margin: auto;
+}
+
+h1 {
+  text-align: center;
+  color: #2c3e50;
+}
+
+.card {
+  background: #fff;
+  padding: 15px;
+  margin: 15px 0;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+  margin-top: 0;
+}
+
+input {
+  padding: 8px;
+  margin: 5px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+button {
+  padding: 8px 12px;
+  background-color: #2980b9;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #3498db;
+}
+
+#inventoryList {
+  list-style: none;
+  padding: 0;
+}
+
+#inventoryList li {
+  padding: 6px;
+  border-bottom: 1px solid #eee;
+}
+
+.log {
+  background-color: #f1f1f1;
+}
+
+#logOutput {
+  background: #fff;
+  padding: 8px;
+  border-radius: 6px;
+  min-height: 50px;
+  font-family: monospace;
+}
